@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+python-dotemv
+anthropic
+pytest
+httpx
